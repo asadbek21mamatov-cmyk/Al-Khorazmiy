@@ -13,11 +13,24 @@
         const skipBtn = document.getElementById('introSkipBtn');
         if (!introOverlay) return;
 
+        try {
+            if (sessionStorage.getItem('ak_intro_seen') === '1') {
+                introOverlay.style.display = 'none';
+                document.body.classList.remove('intro-playing');
+                if (introVideo) {
+                    introVideo.removeAttribute('src');
+                    try { introVideo.load(); } catch (_) {}
+                }
+                return;
+            }
+        } catch (_) {}
+
         let introClosed = false;
 
         function closeNetflixIntro() {
             if (introClosed) return;
             introClosed = true;
+            try { sessionStorage.setItem('ak_intro_seen', '1'); } catch (_) {}
             clearTimeout(safetyTimer);
             introOverlay.classList.add('hide');
             document.body.classList.remove('intro-playing');
@@ -30,6 +43,7 @@
             }, 520);
         }
 
+        try { sessionStorage.setItem('ak_intro_seen', '1'); } catch (_) {}
         document.body.classList.add('intro-playing');
 
         // Unconditional guaranteed exit (5.03s video + buffer = 5.6s max) — NEVER freezes!

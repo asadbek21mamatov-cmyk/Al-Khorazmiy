@@ -19,7 +19,9 @@
     <meta property="og:site_name" content="Al-Khorazmiy International School">
     <meta property="og:title" content="Al-Khorazmiy International School | Namanganning №1 Xalqaro Maktabi">
     <meta property="og:description" content="Zamonaviy texnologiyalar, chuqurlashtirilgan ingliz tili (Native Speakers), STEM fanlari va 100% OTM grantlariga eltuvchi innovatsion ta'lim maskani.">
-    <meta property="og:image" content="school_building.webp">
+    <link rel="canonical" href="https://alkhorazmiy.netlify.app/">
+    <meta property="og:url" content="https://alkhorazmiy.netlify.app/">
+    <meta property="og:image" content="https://alkhorazmiy.netlify.app/assets/hero/school_angle.jpg">
     <meta property="og:locale" content="uz_UZ">
     <meta property="og:locale:alternate" content="ru_RU">
     <meta property="og:locale:alternate" content="en_US">
@@ -28,11 +30,11 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Al-Khorazmiy International School | Namangan">
     <meta name="twitter:description" content="Farzandingizga xalqaro sifatli ta'lim bering — IELTS, STEM, Robototexnika va zamonaviy kampus.">
-    <meta name="twitter:image" content="school_building.webp">
+    <meta name="twitter:image" content="https://alkhorazmiy.netlify.app/assets/hero/school_angle.jpg">
 
     <!-- Preload Intro Video & LCP Hero Image -->
-    <link rel="preload" as="video" href="intro_video.mp4" type="video/mp4" fetchpriority="high">
-    <link rel="preload" as="image" href="school_building.webp" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/hero/school_angle.webp" fetchpriority="high">
+    <script>try{if(sessionStorage.getItem("ak_intro_seen")==="1")document.documentElement.classList.add("intro-seen");}catch(_){}</script>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -72,7 +74,9 @@
       "openingHours": "Mo-Sa 08:00-18:00",
       "sameAs": [
         "https://t.me/al_khorazmiy_school",
-        "https://www.instagram.com/al_xorazmiy.school"
+        "https://www.instagram.com/al_xorazmiy.school",
+        "https://www.youtube.com/@al_khorazmiy_school",
+        "https://www.facebook.com/al_xorazmiy.school"
       ]
     }
     </script>
@@ -203,8 +207,8 @@
                 <div class="social-icons">
                     <a href="https://t.me/al_khorazmiy_school" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram"><i class="fab fa-telegram-plane" aria-hidden="true"></i></a>
                     <a href="https://www.instagram.com/al_xorazmiy.school" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-                    <a href="https://t.me/al_khorazmiy_school" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
-                    <a href="https://www.instagram.com/al_xorazmiy.school" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="https://www.youtube.com/@al_khorazmiy_school" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                    <a href="https://www.facebook.com/al_xorazmiy.school" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
@@ -313,10 +317,12 @@
                         <path d="m12 5 7 7-7 7"></path>
                     </svg>
                 </a>
-                <a href="#videos" class="hero-btn-secondary">
+                <a href="#about" class="hero-btn-secondary">
                     <span data-i18n="hero_btn_about">Maktab haqida</span>
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hero-btn-icon" aria-hidden="true">
-                        <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 16v-4"></path>
+                        <path d="M12 8h.01"></path>
                     </svg>
                 </a>
             </div>
@@ -527,8 +533,8 @@
             
             <!-- INTENSIV CHET TILI -->
             <div class="program-card reveal-up delay-2" id="prog-english">
-                <div class="program-img" style="background:linear-gradient(135deg, #091328, #162a56); display:flex; align-items:center; justify-content:center;">
-                    <i class="fas fa-language" style="font-size:75px; color:rgba(24, 176, 173,0.5);"></i>
+                <div class="program-img">
+                    <img src="english_teacher_1790344506047.webp" alt="Intensiv Ingliz tili" loading="lazy" style="object-position:center 20%;">
                     <span class="program-tag" data-i18n="prog_4_tag">Til ta'limi</span>
                 </div>
                 <div class="program-body">
@@ -1159,16 +1165,16 @@
                 <div class="admission-deadlines">
                     <h4><i class="fas fa-clock" aria-hidden="true"></i> <span data-i18n="adm_dates_title">Muhim Qabul Sanalari</span></h4>
                     <div class="deadline-row">
-                        <span data-i18n="adm_d1">1-bosqich qabul (1-4 sinflar)</span>
-                        <span class="deadline-date" data-i18n="adm_date_1">25 Noyabr 2026</span>
+                        <span data-i18n="adm_d1">Qishki ko'chirib o'tkazish (1–11 sinflar)</span>
+                        <span class="deadline-date" data-i18n="adm_date_1">25 Dekabr 2026 gacha</span>
                     </div>
                     <div class="deadline-row">
-                        <span data-i18n="adm_d2">2-bosqich qabul (5-11 sinflar)</span>
-                        <span class="deadline-date" data-i18n="adm_date_2">20 Dekabr 2026</span>
+                        <span data-i18n="adm_d2">2026–2027 o'quv yili asosiy qabuli</span>
+                        <span class="deadline-date" data-i18n="adm_date_2">Davom etmoqda</span>
                     </div>
                     <div class="deadline-row">
-                        <span data-i18n="adm_d3">Darslarning boshlanishi</span>
-                        <span class="deadline-date" data-i18n="adm_date_3">4 Yanvar 2027</span>
+                        <span data-i18n="adm_d3">Kirish suhbati va sinov kunlari</span>
+                        <span class="deadline-date" data-i18n="adm_date_3">Dushanba – Shanba</span>
                     </div>
                 </div>
             </div>
@@ -1311,8 +1317,8 @@
                 <div class="footer-social">
                     <a href="https://t.me/al_khorazmiy_school" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram-plane" aria-hidden="true"></i></a>
                     <a href="https://www.instagram.com/al_xorazmiy.school" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-                    <a href="https://t.me/al_khorazmiy_school" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
-                    <a href="https://www.instagram.com/al_xorazmiy.school" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="https://www.youtube.com/@al_khorazmiy_school" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                    <a href="https://www.facebook.com/al_xorazmiy.school" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
                 </div>
             </div>
             
@@ -1350,7 +1356,7 @@
         <div class="footer-bottom">
             <div class="footer-bottom-inner">
                 <p>&copy; 2026 Al-Khorazmiy International School. <span data-i18n="f_rights">Barcha huquqlar himoyalangan.</span></p>
-                <p><span data-i18n="f_motto">Ilm bilan yuksak cho'qqilar sari!</span> &bull; <a href="admin.html" style="color:rgba(255,255,255,0.45);font-size:12px;margin-left:6px;" title="Admin Boshqaruv Paneli"><i class="fas fa-lock" aria-hidden="true"></i> Admin</a></p>
+                <p><span data-i18n="f_motto">Ilm bilan yuksak cho'qqilar sari!</span></p>
             </div>
         </div>
     </div>
