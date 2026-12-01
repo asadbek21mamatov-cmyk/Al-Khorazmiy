@@ -34,7 +34,7 @@
 
     <!-- Preload Intro Video & LCP Hero Image -->
     <link rel="preload" as="image" href="assets/hero/school_angle.webp" fetchpriority="high">
-    <script>try{if(sessionStorage.getItem("ak_intro_seen")==="1")document.documentElement.classList.add("intro-seen");}catch(_){}</script>
+    <script>try{if(sessionStorage.getItem("ak_intro_seen")==="1")document.documentElement.classList.add("intro-seen");var _t=localStorage.getItem("al_theme");if(_t==="light")document.documentElement.setAttribute("data-theme","light");}catch(_){}</script>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -376,7 +376,7 @@
     <div class="container">
         <div class="about-grid">
             <div class="about-images reveal-left">
-                <div class="about-img-main"><img src="about_logo_card.webp" alt="Al-Xorazmiy Maktabi"></div>
+                <div class="about-img-main"><img src="about_logo_card.webp" alt="Al-Xorazmiy Maktabi" class="about-logo-light"><img src="about_logo_card_dark.webp" alt="Al-Xorazmiy Maktabi" class="about-logo-dark"></div>
                 <div class="about-img-small"><img src="library_1790344465892.webp" alt="Kutubxona"></div>
                 <div class="about-exp-badge"><strong>5+</strong><span data-i18n="about_exp">Yil tajriba</span></div>
             </div>
@@ -915,7 +915,7 @@
             </div>
             
             <div class="teacher-card reveal-up delay-4">
-                <div class="teacher-img" style="background:linear-gradient(135deg, #10182e, #1a274c); display:flex; align-items:center; justify-content:center;">
+                <div class="teacher-img teacher-img-initials">
                     <div style="width:90px;height:90px;border-radius:50%;background:linear-gradient(135deg,#089391,#007371);display:flex;align-items:center;justify-content:center;color:#fff;font-size:36px;font-family:'Outfit',sans-serif;font-weight:900;">SI</div>
                 </div>
                 <div class="teacher-body">
@@ -932,8 +932,8 @@
 <section class="testimonials-section" aria-label="Ota-onalar fikri">
     <div class="container">
         <div class="section-header center">
-            <div class="section-tag" style="background:rgba(251,191,36,0.15); color:#fbbf24; border-color:rgba(251,191,36,0.3);"><i class="fas fa-comment-dots" aria-hidden="true"></i> <span data-i18n="testi_tag">Ota-onalar fikri</span></div>
-            <h2 class="section-title" style="color:#ffffff;" data-i18n="testi_title">Biz haqimizda <span>nima deyishadi?</span></h2>
+            <div class="section-tag section-tag-gold"><i class="fas fa-comment-dots" aria-hidden="true"></i> <span data-i18n="testi_tag">Ota-onalar fikri</span></div>
+            <h2 class="section-title" data-i18n="testi_title">Biz haqimizda <span>nima deyishadi?</span></h2>
         </div>
         
         <div class="testimonials-grid">
@@ -1306,9 +1306,9 @@
             <div class="footer-brand">
                 <div class="footer-logo">
                     <div class="logo-mark"><img src="logo.webp" alt="Al-Khorazmiy Logo" width="44" height="44" loading="lazy"></div>
-                    <div class="logo-text" style="color:#fff;">
-                        <strong style="color:#fff;font-size:18px;">Al-Khorazmiy</strong>
-                        <span style="color:rgba(255,255,255,0.5);">International School</span>
+                    <div class="logo-text">
+                        <strong>Al-Khorazmiy</strong>
+                        <span>International School</span>
                     </div>
                 </div>
                 <p class="footer-desc" data-i18n="footer_desc">

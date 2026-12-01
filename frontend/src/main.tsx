@@ -41,17 +41,23 @@ function headerOffset() {
   return (document.getElementById("header")?.offsetHeight ?? 80) + 18
 }
 
+function currentTheme(): "light" | "dark" {
+  return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark"
+}
+
 function HeaderLiquidNav() {
   const [lang, setLang] = React.useState(currentLang)
+  const [theme, setTheme] = React.useState<"light" | "dark">(currentTheme)
   const [active, setActive] = React.useState(0)
   const lockUntil = React.useRef(0)
 
-  /* follow site language changes */
+  /* follow site language & theme changes */
   React.useEffect(() => {
     const mo = new MutationObserver(() => {
       setLang(currentLang())
+      setTheme(currentTheme())
     })
-    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] })
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["lang", "data-theme"] })
     return () => mo.disconnect()
   }, [])
 
@@ -97,7 +103,7 @@ function HeaderLiquidNav() {
       items={items}
       active={active}
       onChange={(i) => go(i)}
-      tone="dark"
+      tone={theme}
       dynamicIsland={true}
       sound={false}
     />
