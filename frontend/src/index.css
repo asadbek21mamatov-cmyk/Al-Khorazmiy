@@ -11,7 +11,9 @@
 html.liquid-nav-ready .header-topbar,
 html.liquid-nav-ready .navbar .nav-links,
 html.liquid-nav-ready .navbar .nav-phone,
-html.liquid-nav-ready .navbar .hamburger {
+html.liquid-nav-ready .navbar .hamburger,
+html.liquid-nav-ready .mobile-menu,
+html.liquid-nav-ready .mobile-overlay {
   display: none !important;
 }
 
@@ -428,7 +430,7 @@ html[data-theme="light"] .navbar #themeToggleBtn i {
     overflow: visible !important;
   }
   html.liquid-nav-ready .navbar {
-    padding: 4px 6px !important;
+    padding: 4px 5px !important;
     max-width: calc(100vw - 8px) !important;
     overflow: visible !important;
   }
@@ -454,29 +456,43 @@ html[data-theme="light"] .navbar #themeToggleBtn i {
     font-size: 11px !important;
   }
   .nimbus-nav[data-island="true"] .nimbus-item {
-    padding: 0 5.5px !important;
+    padding: 0 4.5px !important;
     gap: 0 !important;
   }
   .nimbus-nav[data-island="true"] .nimbus-item[data-expanded="true"] {
-    padding: 0 9px !important;
-    gap: 0 !important;
+    padding: 0 8px !important;
+    gap: 4px !important;
   }
   .nimbus-nav[data-island="true"] .nimbus-item[data-expanded="true"] .nimbus-label {
-    display: none !important;
+    display: inline-block !important;
+    max-width: 68px !important;
+    opacity: 1 !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    transform: translateX(0) scale(1) !important;
   }
   .liquid-nav-root .nv-ico svg {
-    width: 14px !important;
-    height: 14px !important;
+    width: 13.5px !important;
+    height: 13.5px !important;
   }
   .navbar .nav-cta {
     padding-left: 4px !important;
-    gap: 3px;
+    gap: 3px !important;
   }
   .navbar .ctrl-btn {
-    height: 28px;
-    min-width: 28px;
-    padding: 0 5px;
+    height: 28px !important;
+    width: 28px !important;
+    min-width: 28px !important;
+    padding: 0 !important;
     font-size: 10.5px;
+  }
+  .navbar #langToggleBtn .fa-chevron-down,
+  .navbar #langLabel {
+    display: none !important;
+  }
+  .navbar .ctrl-btn .flag-img {
+    width: 16px !important;
+    height: 11px !important;
   }
   .navbar #themeToggleBtn {
     display: inline-flex !important;
@@ -486,9 +502,6 @@ html[data-theme="light"] .navbar #themeToggleBtn i {
   }
   .navbar #themeToggleBtn i {
     font-size: 12px !important;
-  }
-  .navbar #langLabel {
-    display: none !important;
   }
 }
 
