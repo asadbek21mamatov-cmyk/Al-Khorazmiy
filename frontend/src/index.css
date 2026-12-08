@@ -209,14 +209,14 @@ html.liquid-nav-ready #header.island-condensed:not(:hover) .navbar .logo {
   color: #ffffff !important;
 }
 
-/* Active item glowing electric cyan inside the water droplet */
+/* Active item inside the clean sliding pill indicator */
 .liquid-nav-root .nimbus-item[aria-current="page"] {
   color: #5eead4 !important;
-  text-shadow: 0 0 12px rgba(45, 212, 191, 0.45);
+  text-shadow: none;
 }
 .liquid-nav-root .nimbus-item[aria-current="page"] .nv-ico svg {
   color: #2dd4bf !important;
-  filter: drop-shadow(0 0 6px rgba(45, 212, 191, 0.7));
+  filter: none;
 }
 
 /* 3. Right Pod: Language & Theme Pill Controls inside the Dynamic Island */
@@ -344,7 +344,7 @@ html[data-theme="light"] .liquid-nav-root .nimbus-item[aria-current="page"] {
 
 html[data-theme="light"] .liquid-nav-root .nimbus-item[aria-current="page"] .nv-ico svg {
   color: #089391 !important;
-  filter: drop-shadow(0 2px 4px rgba(8, 147, 145, 0.3));
+  filter: none;
 }
 
 html[data-theme="light"] .navbar .nav-cta {
@@ -502,6 +502,19 @@ html[data-theme="light"] .navbar #themeToggleBtn i {
   }
   .navbar #themeToggleBtn i {
     font-size: 12px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .nimbus-nav[data-island="true"] .nimbus-item {
+    padding: 0 4px !important;
+  }
+  .nimbus-nav[data-island="true"] .nimbus-item[data-expanded="true"] {
+    padding: 0 7px !important;
+    gap: 3px !important;
+  }
+  .nimbus-nav[data-island="true"] .nimbus-item[data-expanded="true"] .nimbus-label {
+    max-width: 56px !important;
   }
 }
 
