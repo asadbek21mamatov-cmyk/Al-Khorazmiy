@@ -39,7 +39,7 @@ html.liquid-nav-ready #header.island-condensed {
   top: 10px !important;
 }
 
-/* The Dynamic Island Capsule itself */
+/* The Dynamic Island Capsule itself — Crystal Transparent Glass */
 html.liquid-nav-ready .navbar {
   pointer-events: auto !important;
   position: relative !important;
@@ -49,29 +49,27 @@ html.liquid-nav-ready .navbar {
   max-width: calc(100vw - 16px) !important;
   padding: 6px 8px 6px 10px !important;
   border-radius: 999px !important;
-  background: linear-gradient(180deg, rgba(11, 20, 38, 0.9) 0%, rgba(5, 11, 22, 0.95) 100%) !important;
-  backdrop-filter: blur(28px) saturate(1.65) !important;
-  -webkit-backdrop-filter: blur(28px) saturate(1.65) !important;
-  border: 1px solid rgba(255, 255, 255, 0.13) !important;
+  background: rgba(10, 18, 36, 0.24) !important;
+  backdrop-filter: blur(16px) saturate(1.45) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(1.45) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
   box-shadow:
     inset 0 1px 1px rgba(255, 255, 255, 0.28),
-    inset 0 -1px 1px rgba(8, 147, 145, 0.18),
-    0 18px 42px -10px rgba(0, 0, 0, 0.72),
-    0 0 32px -6px rgba(45, 212, 191, 0.24) !important;
+    0 12px 32px -8px rgba(0, 0, 0, 0.38) !important;
   transition:
     transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.3s ease,
     box-shadow 0.38s ease,
     border-color 0.38s ease,
     padding 0.38s cubic-bezier(0.22, 1, 0.36, 1) !important;
 }
 
 html.liquid-nav-ready .navbar:hover {
-  border-color: rgba(45, 212, 191, 0.32) !important;
+  background: rgba(10, 18, 36, 0.32) !important;
+  border-color: rgba(94, 234, 212, 0.36) !important;
   box-shadow:
     inset 0 1px 1px rgba(255, 255, 255, 0.36),
-    inset 0 -1px 1px rgba(45, 212, 191, 0.28),
-    0 22px 48px -10px rgba(0, 0, 0, 0.78),
-    0 0 38px -4px rgba(45, 212, 191, 0.35) !important;
+    0 16px 38px -8px rgba(0, 0, 0, 0.46) !important;
 }
 
 /* Inner flex row inside the Dynamic Island */
@@ -181,19 +179,18 @@ html.liquid-nav-ready #header.island-condensed:not(:hover) .navbar .logo {
 }
 
 .liquid-nav-root .nimbus-nav {
-  --n-tint: rgba(14, 25, 52, 0.52);
+  --n-tint: rgba(255, 255, 255, 0.04);
   --n-fg: #ffffff;
-  --n-fg-soft: rgba(241, 247, 255, 0.72);
-  --n-rim: rgba(255, 255, 255, 0.42);
-  background: rgba(12, 22, 44, 0.48);
-  backdrop-filter: blur(14px) saturate(1.3);
-  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  --n-fg-soft: rgba(241, 247, 255, 0.82);
+  --n-rim: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   border-radius: 999px;
   padding: 4px 5px;
   box-shadow:
-    inset 0 1px 1px rgba(255, 255, 255, 0.48),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.14),
-    0 8px 24px -6px rgba(0, 20, 60, 0.55);
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.12);
 }
 
 .liquid-nav-root .nimbus-item {
@@ -280,33 +277,35 @@ html.liquid-nav-ready #header.island-condensed:not(:hover) .navbar .logo {
 }
 
 /* ==========================================================
-   LIGHT MODE ADAPTATION FOR DYNAMIC ISLAND NAVBAR
+   LIGHT MODE ADAPTATION FOR DYNAMIC ISLAND NAVBAR (TRANSPARENT GLASS)
    ========================================================== */
 html[data-theme="light"].liquid-nav-ready .navbar {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(244, 248, 252, 0.96) 100%) !important;
-  border: 1px solid rgba(15, 23, 42, 0.1) !important;
+  background: rgba(255, 255, 255, 0.36) !important;
+  backdrop-filter: blur(16px) saturate(1.45) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(1.45) !important;
+  border: 1px solid rgba(255, 255, 255, 0.62) !important;
   box-shadow:
-    inset 0 1px 1px rgba(255, 255, 255, 0.95),
-    inset 0 -1px 1px rgba(8, 147, 145, 0.1),
-    0 16px 38px -10px rgba(15, 23, 42, 0.18),
-    0 0 24px -8px rgba(8, 147, 145, 0.2) !important;
+    inset 0 1px 1px rgba(255, 255, 255, 0.85),
+    0 0 0 1px rgba(15, 23, 42, 0.08),
+    0 12px 30px -8px rgba(15, 23, 42, 0.16) !important;
 }
 
 html[data-theme="light"].liquid-nav-ready .navbar:hover {
-  border-color: rgba(8, 147, 145, 0.32) !important;
+  background: rgba(255, 255, 255, 0.46) !important;
+  border-color: rgba(255, 255, 255, 0.8) !important;
   box-shadow:
-    inset 0 1px 1px rgba(255, 255, 255, 1),
-    0 20px 44px -10px rgba(15, 23, 42, 0.22),
-    0 0 30px -6px rgba(8, 147, 145, 0.28) !important;
+    inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    0 0 0 1px rgba(8, 147, 145, 0.22),
+    0 16px 36px -8px rgba(15, 23, 42, 0.2) !important;
 }
 
 html[data-theme="light"] .navbar .logo {
-  border-right-color: rgba(15, 23, 42, 0.1);
+  border-right-color: rgba(15, 23, 42, 0.12);
 }
 
 html[data-theme="light"] .navbar .logo-mark {
-  box-shadow: 0 4px 14px rgba(8, 147, 145, 0.25) !important;
-  border-color: rgba(8, 147, 145, 0.35);
+  box-shadow: 0 4px 12px rgba(8, 147, 145, 0.2) !important;
+  border-color: rgba(8, 147, 145, 0.32);
 }
 
 html[data-theme="light"] .navbar .logo-text strong {
@@ -314,23 +313,24 @@ html[data-theme="light"] .navbar .logo-text strong {
 }
 
 html[data-theme="light"] .navbar .logo-text span {
-  color: #64748b !important;
+  color: #334155 !important;
 }
 
 html[data-theme="light"] .liquid-nav-root .nimbus-nav {
-  --n-tint: rgba(226, 238, 244, 0.65);
+  --n-tint: rgba(255, 255, 255, 0.22);
   --n-fg: #0f172a;
-  --n-fg-soft: rgba(15, 23, 42, 0.68);
-  --n-rim: rgba(255, 255, 255, 0.95);
-  background: rgba(241, 245, 249, 0.85);
+  --n-fg-soft: rgba(15, 23, 42, 0.78);
+  --n-rim: rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   box-shadow:
-    inset 0 1px 1px rgba(255, 255, 255, 0.95),
-    inset 0 0 0 1px rgba(15, 23, 42, 0.08),
-    0 4px 14px -4px rgba(15, 23, 42, 0.08);
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    inset 0 0 0 1px rgba(15, 23, 42, 0.08);
 }
 
 html[data-theme="light"] .liquid-nav-root .nimbus-item {
-  color: #334155;
+  color: #1e293b;
 }
 
 html[data-theme="light"] .liquid-nav-root .nimbus-item:hover {
@@ -338,7 +338,7 @@ html[data-theme="light"] .liquid-nav-root .nimbus-item:hover {
 }
 
 html[data-theme="light"] .liquid-nav-root .nimbus-item[aria-current="page"] {
-  color: #007371 !important;
+  color: #006664 !important;
   text-shadow: none;
 }
 
@@ -348,14 +348,14 @@ html[data-theme="light"] .liquid-nav-root .nimbus-item[aria-current="page"] .nv-
 }
 
 html[data-theme="light"] .navbar .nav-cta {
-  border-left-color: rgba(15, 23, 42, 0.1);
+  border-left-color: rgba(15, 23, 42, 0.12);
 }
 
 html[data-theme="light"] .navbar .ctrl-btn {
-  background: rgba(15, 23, 42, 0.05) !important;
+  background: rgba(255, 255, 255, 0.34) !important;
   border: 1px solid rgba(15, 23, 42, 0.12) !important;
   color: #0f172a !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 2px 6px rgba(15, 23, 42, 0.06);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75), 0 2px 6px rgba(15, 23, 42, 0.06);
 }
 
 html[data-theme="light"] .navbar .ctrl-btn:hover {
